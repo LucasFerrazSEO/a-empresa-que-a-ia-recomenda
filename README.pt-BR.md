@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # A Empresa que a IA Recomenda: materiais de apoio do autor
 
@@ -15,7 +15,7 @@ materiais de apoio do autor. Não são trechos do livro e não reproduzem os
 capítulos.
 
 Os materiais estão em português do Brasil, porque o livro e os leitores
-são brasileiros. Este README existe em inglês e em português.
+são brasileiros. Este README existe em inglês, português e espanhol.
 
 ## Sumário
 
@@ -26,7 +26,8 @@ são brasileiros. Este README existe em inglês e em português.
 - [Métodos](#métodos)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
-- [Projetos relacionados do autor](#projetos-relacionados-do-autor)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -135,19 +136,23 @@ Assistentes de IA, robôs e documentação das plataformas mudam com
 frequência: os nomes e as descrições dos robôs foram conferidos em
 setembro de 2026.
 
-## Projetos relacionados do autor
+## Saiba mais
 
-- [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol):
-  protocolo de medição de citação por sistemas de IA.
-- [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br):
-  modelos JSON-LD por segmento para negócios brasileiros de serviço.
-- [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list):
-  lista aberta de robôs de IA, com verificador de `robots.txt`.
-- [llms-txt-lint](https://github.com/LucasFerrazSEO/llms-txt-lint):
-  confere a estrutura de um arquivo `llms.txt`.
-- [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger):
-  registra rodadas de citação por IA e calcula a participação de cada
-  marca.
+Estas páginas explicam o assunto com mais profundidade.
+
+- [Notas do autor sobre A Empresa que a IA Recomenda](https://lucasferraz.com/livros/a-empresa-que-a-ia-recomenda/) (página do livro no lucasferraz.com): por que o autor escreveu o livro, como os 14 capítulos se dividem em quatro partes, a ficha catalográfica e as referências.
+- [O que é GEO (Generative Engine Optimization)?](https://lucasferrazseo.com/glossario/geo/) (verbete do glossário da Lucas Ferraz SEO): o que é GEO, a diferença para o SEO e como medir a citação em IA.
+- [O que é citação por IA?](https://lucasferrazseo.com/glossario/citacao-por-ia/) (verbete do glossário da Lucas Ferraz SEO): o que é a IA usar a página da empresa como fonte, a diferença de menção e como medir.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol): Protocolo aberto e reproduzível para medir citação e recomendação de marca nas superfícies de busca com IA.
+- [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br): Modelos de JSON-LD para negócios e publishers brasileiros.
+- [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list): Lista versionada de crawlers de IA (busca e treinamento) com verificador de robots.txt.
+- [llms-txt-lint](https://github.com/LucasFerrazSEO/llms-txt-lint): CLI que valida a estrutura de um arquivo llms.txt.
+- [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger): CLI que registra rodadas de citação em IA e calcula o share of voice por marca.
 
 ## Como contribuir
 
