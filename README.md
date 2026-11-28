@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # A Empresa que a IA Recomenda: author's companion materials
 
@@ -15,7 +15,7 @@ here are the author's supporting materials. They are not excerpts from the
 book and do not reproduce its chapters.
 
 The materials are written in Brazilian Portuguese, because the book and
-its readers are Brazilian. This README exists in English and Portuguese.
+its readers are Brazilian. This README exists in English, Portuguese and Spanish.
 
 ## Contents
 
@@ -26,7 +26,8 @@ its readers are Brazilian. This README exists in English and Portuguese.
 - [Methods](#methods)
 - [FAQ](#faq)
 - [Limitations](#limitations)
-- [Related projects by the author](#related-projects-by-the-author)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -136,18 +137,23 @@ sell by quote. They do not cover e-commerce or paid advertising. AI
 assistants, crawlers and platform documentation change often: the bot
 names and descriptions were checked in September 2026.
 
-## Related projects by the author
+## Learn more
 
-- [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol):
-  protocol for measuring citation by AI systems.
-- [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br):
-  JSON-LD templates per segment for Brazilian service businesses.
-- [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list):
-  open list of AI crawlers, with a `robots.txt` checker.
-- [llms-txt-lint](https://github.com/LucasFerrazSEO/llms-txt-lint):
-  checks the structure of an `llms.txt` file.
-- [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger):
-  logs AI citation rounds and calculates share of voice.
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [Notas do autor sobre A Empresa que a IA Recomenda](https://lucasferraz.com/livros/a-empresa-que-a-ia-recomenda/) (book page on lucasferraz.com): why the author wrote the book, how the 14 chapters split into four parts, the catalog record and the references.
+- [O que é GEO (Generative Engine Optimization)?](https://lucasferrazseo.com/glossario/geo/) (glossary entry, Lucas Ferraz SEO): what GEO is, how it differs from SEO and how to measure citation in AI.
+- [O que é citação por IA?](https://lucasferrazseo.com/glossario/citacao-por-ia/) (glossary entry, Lucas Ferraz SEO): what it means for AI to use a company's page as a source, how it differs from a mention and how to measure it.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol): Open, reproducible protocol to measure brand citation and recommendation across AI search surfaces.
+- [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br): JSON-LD templates for Brazilian businesses and publishers.
+- [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list): Versioned list of AI crawlers (search and training) with a robots.txt checker.
+- [llms-txt-lint](https://github.com/LucasFerrazSEO/llms-txt-lint): CLI that validates the structure of an llms.txt file.
+- [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger): CLI that logs AI citation rounds and calculates share of voice per brand.
 
 ## Contributing
 
