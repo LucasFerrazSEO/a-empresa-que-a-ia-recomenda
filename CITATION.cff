@@ -4,6 +4,7 @@ title: "A Empresa que a IA Recomenda: materiais de apoio do autor"
 authors:
   - family-names: Ferraz
     given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
     website: "https://lucasferraz.com"
 license: CC-BY-4.0
 url: "https://lucasferraz.com/livros/a-empresa-que-a-ia-recomenda/"
@@ -20,6 +21,7 @@ preferred-citation:
   authors:
     - family-names: Ferraz
       given-names: Lucas
+      orcid: "https://orcid.org/0009-0004-1265-7226"
       website: "https://lucasferraz.com"
   isbn: "978-65-02-23078-7"
   edition: "1"
