@@ -19,8 +19,24 @@ book and do not reproduce its chapters.
 The materials are written in Brazilian Portuguese, because the book and
 its readers are Brazilian. This README exists in English, Portuguese and Spanish.
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Author's companion materials (checklists and templates) for the book *A Empresa que a IA Recomenda*, not the text of the book |
+| Who it is for | Readers of the book, owners of Brazilian service businesses that sell by quote, and professionals who use the materials with clients |
+| Problem it solves | Putting the themes of the book's four parts into practice with ready templates and checklists |
+| What it includes | `llms.txt` template, `robots.txt` template, JSON-LD entity template (Organization + Person), checklists for the business owner, response policy template, 90-day plan template |
+| Content language | Brazilian Portuguese |
+| Related surfaces | Google and AI assistants |
+| Limitations | Generic templates for Brazilian service businesses that sell by quote, with no coverage of e-commerce or paid advertising |
+| License | CC BY 4.0 (materials only, not the text of the book) |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | Cite this repository (`CITATION.cff`), with the book (ISBN 978-65-02-23078-7) as the preferred citation |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [About the book](#about-the-book)
 - [What is in this repository](#what-is-in-this-repository)
 - [How to cite](#how-to-cite)

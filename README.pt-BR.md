@@ -19,8 +19,24 @@ capítulos.
 Os materiais estão em português do Brasil, porque o livro e os leitores
 são brasileiros. Este README existe em inglês, português e espanhol.
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Materiais de apoio do autor (checklists e modelos) para o livro *A Empresa que a IA Recomenda*, sem o texto do livro |
+| Para quem é | Leitores do livro, donos de prestadores de serviço brasileiros que vendem por orçamento e profissionais que usam os materiais com clientes |
+| Problema que resolve | Pôr em prática os temas das quatro partes do livro com modelos e checklists prontos |
+| O que inclui | Modelo de `llms.txt`, modelo de `robots.txt`, modelo de JSON-LD de entidade (Organization + Person), checklists para o dono do negócio, modelo de política de resposta, modelo de plano de 90 dias |
+| Idioma do conteúdo | Português do Brasil |
+| Superfícies relacionadas | Google e assistentes de IA |
+| Limitações | Modelos genéricos para prestadores de serviço brasileiros que vendem por orçamento, sem tratar de loja virtual nem de anúncio pago |
+| Licença | CC BY 4.0 (só os materiais, não o texto do livro) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | Cite this repository (`CITATION.cff`), com o livro (ISBN 978-65-02-23078-7) como citação preferida |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Sobre o livro](#sobre-o-livro)
 - [O que o repositório contém](#o-que-o-repositório-contém)
 - [Como citar](#como-citar)

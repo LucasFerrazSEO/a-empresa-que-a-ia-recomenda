@@ -20,8 +20,24 @@ reproducen sus capítulos.
 Los materiales están escritos en portugués de Brasil, porque el libro y sus
 lectores son brasileños. Este README existe en inglés, portugués y español.
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Materiales de apoyo del autor (listas de verificación y plantillas) para el libro *A Empresa que a IA Recomenda*, sin el texto del libro |
+| Para quién es | Lectores del libro, dueños de negocios de servicios brasileños que venden por presupuesto y profesionales que usan los materiales con clientes |
+| Problema que resuelve | Llevar a la práctica los temas de las cuatro partes del libro con plantillas y listas de verificación listas para usar |
+| Qué incluye | Plantilla de `llms.txt`, plantilla de `robots.txt`, plantilla de JSON-LD de entidad (Organization + Person), listas de verificación para el dueño del negocio, plantilla de política de respuesta, plantilla de plan de 90 días |
+| Idioma del contenido | Portugués de Brasil |
+| Superficies relacionadas | Google y asistentes de IA |
+| Limitaciones | Plantillas genéricas para negocios de servicios brasileños que venden por presupuesto, sin cubrir comercio electrónico ni publicidad pagada |
+| Licencia | CC BY 4.0 (solo los materiales, no el texto del libro) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | Cite this repository (`CITATION.cff`), con el libro (ISBN 978-65-02-23078-7) como cita preferida |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Sobre el libro](#sobre-el-libro)
 - [Qué contiene este repositorio](#qué-contiene-este-repositorio)
 - [Cómo citar](#cómo-citar)
