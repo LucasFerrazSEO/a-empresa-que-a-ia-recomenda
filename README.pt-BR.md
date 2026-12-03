@@ -31,7 +31,7 @@ são brasileiros. Este README existe em inglês, português e espanhol.
 | Superfícies relacionadas | Google e assistentes de IA |
 | Limitações | Modelos genéricos para prestadores de serviço brasileiros que vendem por orçamento, sem tratar de loja virtual nem de anúncio pago |
 | Licença | CC BY 4.0 (só os materiais, não o texto do livro) |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
 | Como citar | Cite this repository (`CITATION.cff`), com o livro (ISBN 978-65-02-23078-7) como citação preferida |
 
 ## Sumário

@@ -32,7 +32,7 @@ lectores son brasileños. Este README existe en inglés, portugués y español.
 | Superficies relacionadas | Google y asistentes de IA |
 | Limitaciones | Plantillas genéricas para negocios de servicios brasileños que venden por presupuesto, sin cubrir comercio electrónico ni publicidad pagada |
 | Licencia | CC BY 4.0 (solo los materiales, no el texto del libro) |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
 | Cómo citar | Cite this repository (`CITATION.cff`), con el libro (ISBN 978-65-02-23078-7) como cita preferida |
 
 ## Contenido
