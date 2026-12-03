@@ -10,6 +10,8 @@ checklists and templates written by the author to support the themes of
 the book's four parts: templates of `llms.txt`, `robots.txt` and JSON-LD,
 checklists for the business owner and a 90-day plan template.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the CC BY 4.0 license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 **This repository does not contain the text of the book.** The materials
 here are the author's supporting materials. They are not excerpts from the
 book and do not reproduce its chapters.
