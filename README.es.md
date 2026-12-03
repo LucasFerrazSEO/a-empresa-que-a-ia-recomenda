@@ -11,6 +11,8 @@ temas de las cuatro partes del libro: plantillas de `llms.txt`, `robots.txt`
 y JSON-LD, listas de verificación para el dueño del negocio y una plantilla
 de plan de 90 días.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia CC BY 4.0. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 **Este repositorio no contiene el texto del libro.** Los materiales de aquí
 son materiales de apoyo del autor. No son extractos del libro y no
 reproducen sus capítulos.

@@ -10,6 +10,8 @@ apoiar os temas das quatro partes do livro: modelos de `llms.txt`,
 `robots.txt` e JSON-LD, checklists para o dono do negócio e um modelo de
 plano de 90 dias.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença CC BY 4.0. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 **Este repositório não contém o texto do livro.** Os materiais daqui são
 materiais de apoio do autor. Não são trechos do livro e não reproduzem os
 capítulos.
