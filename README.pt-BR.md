@@ -10,7 +10,7 @@ apoiar os temas das quatro partes do livro: modelos de `llms.txt`,
 `robots.txt` e JSON-LD, checklists para o dono do negócio e um modelo de
 plano de 90 dias.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença CC BY 4.0. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença CC BY 4.0. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 **Este repositório não contém o texto do livro.** Os materiais daqui são
 materiais de apoio do autor. Não são trechos do livro e não reproduzem os
@@ -31,7 +31,7 @@ são brasileiros. Este README existe em inglês, português e espanhol.
 | Superfícies relacionadas | Google e assistentes de IA |
 | Limitações | Modelos genéricos para prestadores de serviço brasileiros que vendem por orçamento, sem tratar de loja virtual nem de anúncio pago |
 | Licença | CC BY 4.0 (só os materiais, não o texto do livro) |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | Cite this repository (`CITATION.cff`), com o livro (ISBN 978-65-02-23078-7) como citação preferida |
 
 ## Sumário
@@ -156,11 +156,9 @@ setembro de 2026.
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
 - [Notas do autor sobre A Empresa que a IA Recomenda](https://lucasferraz.com/livros/a-empresa-que-a-ia-recomenda/) (página do livro no lucasferraz.com): por que o autor escreveu o livro, como os 14 capítulos se dividem em quatro partes, a ficha catalográfica e as referências.
-- [O que é GEO (Generative Engine Optimization)?](https://lucasferrazseo.com/glossario/geo/) (verbete do glossário da Lucas Ferraz SEO): o que é GEO, a diferença para o SEO e como medir a citação em IA.
-- [O que é citação por IA?](https://lucasferrazseo.com/glossario/citacao-por-ia/) (verbete do glossário da Lucas Ferraz SEO): o que é a IA usar a página da empresa como fonte, a diferença de menção e como medir.
 
 ## Repositórios relacionados
 

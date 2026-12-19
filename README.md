@@ -10,7 +10,7 @@ checklists and templates written by the author to support the themes of
 the book's four parts: templates of `llms.txt`, `robots.txt` and JSON-LD,
 checklists for the business owner and a 90-day plan template.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the CC BY 4.0 license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, under the CC BY 4.0 license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 **This repository does not contain the text of the book.** The materials
 here are the author's supporting materials. They are not excerpts from the
@@ -31,7 +31,7 @@ its readers are Brazilian. This README exists in English, Portuguese and Spanish
 | Related surfaces | Google and AI assistants |
 | Limitations | Generic templates for Brazilian service businesses that sell by quote, with no coverage of e-commerce or paid advertising |
 | License | CC BY 4.0 (materials only, not the text of the book) |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | Cite this repository (`CITATION.cff`), with the book (ISBN 978-65-02-23078-7) as the preferred citation |
 
 ## Contents
@@ -157,11 +157,9 @@ names and descriptions were checked in September 2026.
 
 ## Learn more
 
-These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+This page explains the subject in more depth. It is written in Brazilian Portuguese.
 
 - [Notas do autor sobre A Empresa que a IA Recomenda](https://lucasferraz.com/livros/a-empresa-que-a-ia-recomenda/) (book page on lucasferraz.com): why the author wrote the book, how the 14 chapters split into four parts, the catalog record and the references.
-- [O que é GEO (Generative Engine Optimization)?](https://lucasferrazseo.com/glossario/geo/) (glossary entry, Lucas Ferraz SEO): what GEO is, how it differs from SEO and how to measure citation in AI.
-- [O que é citação por IA?](https://lucasferrazseo.com/glossario/citacao-por-ia/) (glossary entry, Lucas Ferraz SEO): what it means for AI to use a company's page as a source, how it differs from a mention and how to measure it.
 
 ## Related repositories
 
